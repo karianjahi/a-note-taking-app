@@ -5,7 +5,9 @@ let currentContent = "";
 
 noteEl.addEventListener("blur", () => {
     const newContent = noteEl.innerHTML;
-    console.log(newContent);
+    currentContent = newContent;
+    console.log(currentContent);
+    statusEl.textContent = "Note saved successfully!";
 });
 
 window.addEventListener("DOMContentLoaded", () => {
